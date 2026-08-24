@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101512">
+  <meta name="description" content="TURNING POINT: War For Your Country — a browser-based WWII historical arcade shooter.">
+  <title>TURNING POINT — War For Your Country</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game" aria-label="TURNING POINT battlefield"></canvas>
+  <div id="ui" class="ui-root"></div>
+  <div id="touch-controls" class="touch-controls" aria-label="Touch combat controls">
+    <button class="touch-top touch-fullscreen" data-touch-action="fullscreen" aria-label="Toggle fullscreen"><span>FULL</span></button>
+    <button class="touch-top touch-pause" data-touch-action="pause" aria-label="Pause game"><span>II</span></button>
+
+    <div class="touch-stick touch-move" data-stick="move" aria-label="Movement joystick">
+      <div class="touch-stick-ring"><i></i><i></i><i></i><i></i><div class="touch-stick-knob"><span>MOVE</span></div></div>
+    </div>
+    <div class="touch-stick touch-aim" data-stick="aim" aria-label="Aim joystick">
+      <div class="touch-stick-ring aim-ring"><i></i><i></i><i></i><i></i><div class="touch-stick-knob"><span>AIM</span></div></div>
+    </div>
+
+    <button class="touch-action touch-fire" data-touch-action="fire" aria-label="Fire weapon"><span class="fire-mark">●</span><small>FIRE</small></button>
+
+    <button class="touch-action touch-sprint" data-touch-action="sprint" aria-label="Hold to sprint"><span class="touch-key">RUN</span><small>SPRINT</small></button>
+    <button class="touch-action touch-reload" data-touch-action="reload" aria-label="Reload"><span class="touch-key">R</span><small>RELOAD</small></button>
+    <button class="touch-action touch-use" data-touch-action="interact" aria-label="Interact"><span class="touch-key">E</span><small>USE</small></button>
+    <button class="touch-action touch-swap" data-touch-action="swap" aria-label="Switch weapon"><span class="touch-key">2</span><small>SWAP</small></button>
+
+    <div class="touch-ordnance" aria-label="Grenades and air support">
+      <button class="touch-action ordnance frag" data-touch-action="frag" aria-label="Throw fragmentation grenade"><span class="touch-key">G</span><small>FRAG</small><b data-touch-count="frag">0</b></button>
+      <button class="touch-action ordnance smoke" data-touch-action="smoke" aria-label="Throw smoke grenade"><span class="touch-key">H</span><small>SMOKE</small><b data-touch-count="smoke">0</b></button>
+      <button class="touch-action ordnance flash" data-touch-action="flash" aria-label="Throw concussion grenade"><span class="touch-key">F</span><small>FLASH</small><b data-touch-count="flash">0</b></button>
+      <button class="touch-action ordnance air" data-touch-action="special" aria-label="Call air support"><span class="touch-key">B</span><small>AIR</small><b data-touch-count="special">0</b></button>
+    </div>
+  </div>
+  <div id="modal-root" class="modal-root" aria-live="polite"></div>
+  <div id="boot-error" class="boot-error" role="alert"></div>
+
+  <!-- Flat classic-script build: upload these root files together; no server needed. -->
+  <script src="util.js"></script>
+  <script src="countries.js"></script>
+  <script src="weapons.js"></script>
+  <script src="vehicles.js"></script>
+  <script src="missions.js"></script>
+  <script src="history.js"></script>
+  <script src="sprites.js"></script>
+  <script src="audio.js"></script>
+  <script src="effects.js"></script>
+  <script src="terrain.js"></script>
+  <script src="projectiles.js"></script>
+  <script src="player.js"></script>
+  <script src="enemy.js"></script>
+  <script src="tanks.js"></script>
+  <script src="aircraft.js"></script>
+  <script src="objectives.js"></script>
+  <script src="world.js"></script>
+  <script src="hud.js"></script>
+  <script src="quiz.js"></script>
+  <script src="menu.js"></script>
+  <script src="touch.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
